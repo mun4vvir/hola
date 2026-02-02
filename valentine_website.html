@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Valentine ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 400px;
+      width: 90%;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .heart {
+      font-size: 3rem;
+      animation: beat 1s infinite;
+      margin: 20px 0;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 30px;
+      background: #fff;
+      color: #ff4f7a;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background: #ffe3ec;
+    }
+    .hidden-message {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.15rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hey You 😏❤️</h1>
+    <p>
+      I was going to write something very romantic here…
+      <br />
+      but then I remembered I’m awkward.
+    </p>
+    <div class="heart">❤️</div>
+    <p>
+      So instead, I made a whole website
+      just to say:
+      <br />
+      I kinda, sorta, totally like you. A lot. 😌
+    </p>
+    <button onclick="showMessage()">Click at your own risk 😂💌</button>
+    <div class="hidden-message" id="message">
+      <div style="font-size:1.4rem;font-weight:700;margin-bottom:10px;">
+        🧠 Me: Act cool.
+        <br />
+        ❤️ My heart: ABSOLUTELY NOT.
+      </div>
+      <div style="font-size:1.1rem;opacity:0.95;">
+        I tried to play it normal…
+        <br />
+        then I built a website.
+        <br /><br />
+        You’ve officially unlocked:
+        <br />
+        my heart 💖, my time ⏰,
+        and my snacks 🍿.
+        <br /><br />
+        So… will you be my Valentine?
+        <br />
+        <span style="font-size:0.95rem;">(Side effects may include excessive smiling 😁)</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('message').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
